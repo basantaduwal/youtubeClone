@@ -1,17 +1,48 @@
-# React + Vite
+# YouTube Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive YouTube clone built with React, Vite, React Router, and the YouTube Data API v3.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Category Feed**: Browse trending/popular videos by category (Home, Gaming, Automobiles, Sports, Entertainment, Tech, Music, Blogs, News) from the collapsible sidebar.
+- **Video Player Page**: Watch videos via embedded YouTube player with live view counts, publish timestamps, like counts, channel avatar, subscriber count, video description, and comment threads.
+- **Recommended Videos**: Dynamically fetches and links related popular videos by category on the video watch page.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 19** (`react`, `react-dom`)
+- **React Router 7** (`react-router-dom`)
+- **Moment.js** (`moment`) for relative timestamps
+- **Vite** for development and production builds
+- **Oxlint** for linting
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-# youtubeClone
+### Prerequisites
+
+- Node.js (v18+ recommended)
+- A YouTube Data API v3 key
+
+### Installation
+
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+2. Configure your YouTube Data API v3 key in `src/data.js`:
+   ```js
+   export const API_KEY = "YOUR_YOUTUBE_API_KEY";
+   ```
+
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## Available Scripts
+
+- `npm run dev` — Start the Vite development server
+- `npm run build` — Build the production bundle into `dist/`
+- `npm run preview` — Preview the production build locally
+- `npm run lint` — Run `oxlint` across the project
