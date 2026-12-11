@@ -2,6 +2,8 @@
 
 A responsive YouTube clone built with React, Vite, React Router, and the YouTube Data API v3.
 
+**Live Demo:** https://youtube-clone-bd10.vercel.app/
+
 ## Features
 
 - **Category Feed**: Browse trending/popular videos by category (Home, Gaming, Automobiles, Sports, Entertainment, Tech, Music, Blogs, News) from the collapsible sidebar.
